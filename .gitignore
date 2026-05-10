@@ -1,0 +1,8 @@
+volumes/mongodb/**
+volumes/postgres/**
+volumes/rabbitmq/**
+!volumes/mongodb/.gitkeep
+!volumes/postgres/.gitkeep
+!volumes/rabbitmq/.gitkeep
+
+.idea
